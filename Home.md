@@ -26,7 +26,22 @@ Le due componenti comunicano tramite richieste HTTP.
 | `backend-api/`             | Codice backend Node.js (API REST, persistenza su file, test su APIary).                                  |
 | `backend-api/data/`        | Cartella contenente tutti i file di dati in formato JSON usati dal backend                               |
 | `backend-api/main.js`      | File principale che avvia il server Express, configura le rotte e importa i moduli di gestione           |
-| `backend-api/gestione_autenticazione.js`      | Gestisce le operazioni di autenticazione e interagisce con il sistema di hash per protezione password
+| `backend-api/gestione_autenticazione.js`      | Gestisce le operazioni di autenticazione e interagisce con il sistema di hash per protezione password |
+| `backend-api/gestione_cittadino.js`      | Espone le API per l'accesso ai dati personali e al monitoraggio dei comportamenti dei cittadini, aggiornando i dati e lo storico. |
+| `backend-api/gestione_premi.js`      | Gestisce la logica di visualizzazione e riscatto dei premi: verifica il saldo utente, sottrae i punti e aggiorna lo storico. |
+| `backend-api/gestione_punti.js` | Contiene la logica per l'assegnazione dei punti in base ai dati raccolti, leggendo da assegnazione_punti.json e aggiornando storico.json e il saldo utente. |
+| `backend-api/gestione_utenti.js' | Gestisce i dati anagrafici e di profilo degli utenti: modifica delle informazioni, aggiornamento, recupero dati utente.|
+| `backend-api/mailer.js' | Gestisce l’invio di email automatiche, in particolare per il recupero password tramite token temporaneo. |
+| `backend-api/mongodb.js' | Contiene la configurazione della connessione a MongoDB e la definizione dei modelli utente usati per operazioni su database. |
+| `backend-api/password_reset_tokens.txt' | File temporaneo che memorizza i token generati per il reset password, associandoli alle email e controllando la validità. |
+
+
+
+
+
+
+           
+
 
 
 
