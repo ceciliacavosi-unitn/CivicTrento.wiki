@@ -21,19 +21,15 @@ Le due componenti comunicano tramite richieste HTTP.
 | `lib/presentazione/`      | Schermate, widget e gestione UI.                                                      |
 | `lib/servizi/`            | Servizi di comunicazione HTTP verso il backend attraverso URL in lib/config           |
 
-| Percorso                   | Descrizione                                                                 |
-|----------------------------|-----------------------------------------------------------------------------|
-| `backend-api/`             | Codice backend Node.js (API REST, persistenza su file, test su APIary).     |
-| `backend-api/data/`        |                                 |
-| `backend-api/node_modules` |     |
-| `backend-api/`             |                                             |
-| `backend-api/`             |                              |
-| `backend-api/`             |      |
+| Percorso                   | Descrizione                                                                                              |
+|----------------------------|----------------------------------------------------------------------------------------------------------|
+| `backend-api/`             | Codice backend Node.js (API REST, persistenza su file, test su APIary).                                  |
+| `backend-api/data/`        | Cartella contenente tutti i file di dati in formato JSON usati dal backend                               |
+| `backend-api/main.js`      | File principale che avvia il server Express, configura le rotte e importa i moduli di gestione           |
+| `backend-api/gestione_autenticazione.js`      | Gestisce le operazioni di autenticazione e interagisce con il sistema di hash per protezione password
 
--> crerei delle cartelle dove mettiamo dentro tutti i:
-  -.json
-  -.js
-  -.txt
+
+
 
 ---
 
