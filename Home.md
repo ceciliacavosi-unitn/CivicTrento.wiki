@@ -77,7 +77,7 @@ Le due componenti comunicano tramite richieste HTTP.
 
 ---
 
-## 🎨 `lib/presentazione/`
+## `lib/presentazione/`
 
 ### `gestione/`
 - `theme_provider.dart`: provider per gestire il tema chiaro/scuro e memorizzazione via `SharedPreferences`.
@@ -98,7 +98,7 @@ Le due componenti comunicano tramite richieste HTTP.
 
 ---
 
-## 🔌 `lib/servizi/`
+## `lib/servizi/`
 
 - `auth_service.dart`: login, registrazione, logout, cancellazione utente.
 - `cittadino_service.dart`: inserimento, modifica e cancellazione **singola** o **completa** dei dati.
