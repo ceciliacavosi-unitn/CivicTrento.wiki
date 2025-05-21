@@ -11,7 +11,7 @@ Le due componenti comunicano tramite richieste HTTP.
 
 ---
 
-##Struttura generale del progetto
+## Struttura generale del progetto
 
 | Percorso                  | Descrizione                                                                           |
 |---------------------------|---------------------------------------------------------------------------------------|
