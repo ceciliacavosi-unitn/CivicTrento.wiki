@@ -118,17 +118,17 @@ Le due componenti comunicano tramite richieste HTTP.
 6. Cancellazione ➜ `AuthService.deleteAccount()` + `CittadinoService.deleteData(...)`
 ---
 ## Suddivisione User story per ogni branch
-1. main: Compatibilità dispositivi
-2. feature_delete-account_logout_data-cittadino: Logout sicuro, Cancellazione account
-3. feature_guadagnoCC_storici: Guadagno punti, Penalità punti, Storico punti generico, Storico multe, Storico bollette, Storico spostamenti
-4. feature_login_reg: Registrazione Utente, Login Utente, Modifica dati personali, Modifica password
-5. feature_data-validation: Password sicura, Validazione dati
-6. feature_premi: Premi: detrazioni fiscali o buoni sconto, Elenco ricompense
-7. feature_consesoGDPR: Consenso GDPR
-8. feature_recupero-password: Recupero password
-9. feature_mongodb: Criptazine password, Salvataggio dati, Database locale dati
-10. feature_setting: Modalità chiaro/scuro
-11. feature_GUI: Dashboard utente, Interfaccia intuitiva, Interfaccia italiana
+1. **main**: Compatibilità dispositivi
+2. **feature_delete-account_logout_data-cittadino**: Logout sicuro, Cancellazione account
+3. **feature_guadagnoCC_storici**: Guadagno punti, Penalità punti, Storico punti generico, Storico multe, Storico bollette, Storico spostamenti
+4. **feature_login_reg**: Registrazione Utente, Login Utente, Modifica dati personali, Modifica password
+5. **feature_data-validation**: Password sicura, Validazione dati
+6. **feature_premi**: Premi: detrazioni fiscali o buoni sconto, Elenco ricompense
+7. **feature_consesoGDPR**: Consenso GDPR
+8. **feature_recupero-password**: Recupero password
+9. **feature_mongodb**: Criptazine password, Salvataggio dati, Database locale dati
+10. **feature_setting**: Modalità chiaro/scuro
+11. **feature_GUI**: Dashboard utente, Interfaccia intuitiva, Interfaccia italiana
 
 ---
 
