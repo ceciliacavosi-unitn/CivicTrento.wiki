@@ -1,6 +1,6 @@
-#Documentazione del Progetto CivicCoins
+# Documentazione del Progetto CivicCoins
 
-##Panoramica
+## Panoramica
 
 Il progetto CivicCoins è suddiviso in due macro-componenti:
 
