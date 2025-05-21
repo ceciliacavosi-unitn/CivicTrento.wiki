@@ -108,7 +108,7 @@ Le due componenti comunicano tramite richieste HTTP.
 
 ---
 
-##Flusso di autenticazione
+## Flusso di autenticazione
 
 1. Registrazione (`/auth/register`)
 2. Login (`/auth/login`)
@@ -117,7 +117,7 @@ Le due componenti comunicano tramite richieste HTTP.
 5. Logout ➜ `AuthService.logout()` + pulizia cache
 6. Cancellazione ➜ `AuthService.deleteAccount()` + `CittadinoService.deleteData(...)`
 ---
-##Suddivisione User story per ogni branch
+## Suddivisione User story per ogni branch
 1. main: Compatibilità dispositivi
 2. feature_delete-account_logout_data-cittadino: Logout sicuro, Cancellazione account
 3. feature_guadagnoCC_storici: Guadagno punti, Penalità punti, Storico punti generico, Storico multe, Storico bollette, Storico spostamenti
@@ -132,7 +132,7 @@ Le due componenti comunicano tramite richieste HTTP.
 
 ---
 
-##Conclusione
+## Conclusione
 
 Il progetto segue un'architettura modulare:
 
