@@ -30,17 +30,10 @@ Le due componenti comunicano tramite richieste HTTP.
 | `backend-api/gestione_cittadino.js`      | Espone le API per l'accesso ai dati personali e al monitoraggio dei comportamenti dei cittadini, aggiornando i dati e lo storico. |
 | `backend-api/gestione_premi.js`      | Gestisce la logica di visualizzazione e riscatto dei premi: verifica il saldo utente, sottrae i punti e aggiorna lo storico. |
 | `backend-api/gestione_punti.js` | Contiene la logica per l'assegnazione dei punti in base ai dati raccolti, leggendo da assegnazione_punti.json e aggiornando storico.json e il saldo utente. |
-| `backend-api/gestione_utenti.js' | Gestisce i dati anagrafici e di profilo degli utenti: modifica delle informazioni, aggiornamento, recupero dati utente.|
-| `backend-api/mailer.js' | Gestisce l’invio di email automatiche, in particolare per il recupero password tramite token temporaneo. |
-| `backend-api/mongodb.js' | Contiene la configurazione della connessione a MongoDB e la definizione dei modelli utente usati per operazioni su database. |
-| `backend-api/password_reset_tokens.txt' | File temporaneo che memorizza i token generati per il reset password, associandoli alle email e controllando la validità. |
-
-
-
-
-
-
-           
+| `backend-api/gestione_utenti.js` | Gestisce i dati anagrafici e di profilo degli utenti: modifica delle informazioni, aggiornamento, recupero dati utente.|
+| `backend-api/mailer.js` | Gestisce l’invio di email automatiche, in particolare per il recupero password tramite token temporaneo. |
+| `backend-api/mongodb.js` | Contiene la configurazione della connessione a MongoDB e la definizione dei modelli utente usati per operazioni su database. |
+| `backend-api/password_reset_tokens.txt` | File temporaneo che memorizza i token generati per il reset password, associandoli alle email e controllando la validità. |
 
 
 
@@ -115,18 +108,7 @@ Le due componenti comunicano tramite richieste HTTP.
 
 ---
 
-## ✅ Novità recenti (aggiornamenti 2025)
-
-- ✅ Aggiunto endpoint e logica per il **logout** dell’utente.
-- ✅ Implementata la **cancellazione completa** dell’account (`/auth/delete_user`) + eliminazione dei dati in `data.txt`.
-- ✅ Aggiornata la UI `impostazioni_screen.dart` per:
-  - richiamare `AuthService.logout()` e `AuthService.deleteAccount()`
-  - rimuovere anche i dati con `CittadinoService.deleteData(...)` per ogni campo.
-- ✅ Implementata gestione tema chiaro/scuro con `Provider`.
-
----
-
-## ▶️ Flusso di autenticazione
+##Flusso di autenticazione
 
 1. Registrazione (`/auth/register`)
 2. Login (`/auth/login`)
@@ -134,29 +116,33 @@ Le due componenti comunicano tramite richieste HTTP.
 4. Accesso all’app
 5. Logout ➜ `AuthService.logout()` + pulizia cache
 6. Cancellazione ➜ `AuthService.deleteAccount()` + `CittadinoService.deleteData(...)`
+---
+##Suddivisione User story per ogni branch
+1. main: Compatibilità dispositivi
+2. feature_delete-account_logout_data-cittadino: Logout sicuro, Cancellazione account
+3. feature_guadagnoCC_storici: Guadagno punti, Penalità punti, Storico punti generico, Storico multe, Storico bollette, Storico spostamenti
+4. feature_login_reg: Registrazione Utente, Login Utente, Modifica dati personali, Modifica password
+5. feature_data-validation: Password sicura, Validazione dati
+6. feature_premi: Premi: detrazioni fiscali o buoni sconto, Elenco ricompense
+7. feature_consesoGDPR: Consenso GDPR
+8. feature_recupero-password: Recupero password
+9. feature_mongodb: Criptazine password, Salvataggio dati, Database locale dati
+10. feature_setting: Modalità chiaro/scuro
+11. feature_GUI: Dashboard utente, Interfaccia intuitiva, Interfaccia italiana
 
 ---
 
-## 📌 Conclusione
+##Conclusione
 
-Il progetto segue un'architettura chiara e modulare:
+Il progetto segue un'architettura modulare:
 
 - Separazione tra **logica di dominio** e **UI**.
 - Servizi HTTP centralizzati e facilmente estendibili.
 - Documentazione e costanti centralizzate.
 - Supporto a tema dinamico e sessione utente persistente.
 
-Perfetto per un'app pubblica o prototipale in ambito civico.
+Ideata per un'app prototipabile in ambito civico.
 
-User story per ogni branch
--main: Compatibilità dispositivi
--feature_delete-account_logout_data-cittadino: Logout sicuro, Cancellazione account
--feature_guadagnoCC_storici: Guadagno punti, Penalità punti, Storico punti generico, Storico multe, Storico bollette, Storico spostamenti
--feature_login_reg: Registrazione Utente, Login Utente, Modifica dati personali, Modifica password
--feature_data-validation: Password sicura, Validazione dati
--feature_premi: Premi: detrazioni fiscali o buoni sconto, Elenco ricompense
--feature_consesoGDPR: Consenso GDPR
--feature_recupero-password: Recupero password
--feature_mongodb: Criptazine password, Salvataggio dati, Database locale dati
--feature_setting: Modalità chiaro/scuro
--feature_GUI: Dashboard utente, Interfaccia intuitiva, Interfaccia italiana
+
+
+
