@@ -143,6 +143,5 @@ Il progetto segue un'architettura modulare:
 
 Ideata per un'app prototipabile in ambito civico.
 
-
-
+Sperando che sia un progetto completo che vada oltre alle sue aspettative!
 
